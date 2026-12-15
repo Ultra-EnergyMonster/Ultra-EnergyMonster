@@ -1,7 +1,6 @@
 # Hi, I'm Tom 👋
 
 💻 Aspiring IT Support Technician / Infrastructure Engineer / Aspired Hardware Technician
-📍 Stoke-on-Trent, UK
 
 I focus on developing practical, real-world IT skills through hands-on projects, home lab environments, and structured troubleshooting. My goal is to secure a junior IT role where I can apply my knowledge, continue learning, and contribute effectively from day one.
 
@@ -59,7 +58,3 @@ Real-world troubleshooting simulations:
 * Continue developing real-world, practical experience
 
 ---
-
-## 📫 Contact
-
-* rzeczkowskitomasz1@gmail.com
